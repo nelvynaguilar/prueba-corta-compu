@@ -1,0 +1,34 @@
+body {
+    font-family: Arial;
+    background: url("https://media.es.wired.com/photos/6425e0e4b4e328f8839787f4/16:9/w_2560%2Cc_limit/Lamborghini-Revuelto-Featured-Gear.jpg") no-repeat center;
+    background-size: cover;
+    margin: 0;
+}
+
+
+header {
+    background: url(https://1000marcas.net/wp-content/uploads/2020/01/Lamborghini-Logo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.a:HOVER{
+
+    COLOR: rgb(255, 0, 0);
+    font-family: 'Courier New', Courier, monospace;
+
+}
+.input:focus {
+    border: 2px solid rgb(47, 0, 255);
+}
+
+
+.texto::first-letter {
+    font-size: 30px;
+    color: rgb(0, 255, 13);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+}
